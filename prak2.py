@@ -1,0 +1,11 @@
+a = float(input("masukkan angka pertama  : "))
+b = float(input("masukkan angka kedua    : "))
+c = float(input("masukkan angka ketiga   : "))     
+
+if a >= b and a >= c:
+    terbesar = a
+elif b >= a and b >= c:
+    terbesar = b
+else:
+    terbesar = c
+print("Nilai terbesar adalah : ", terbesar)
